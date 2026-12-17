@@ -143,7 +143,7 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
   </picture>
 </p>
 
-At **[DIYAK](https://github.com/diyak-firat)** (NLP &amp; AI Research Club), I coordinate weekly paper readings, critical literature breakdowns, and code-level replications. Alongside club work, I submitted a **TUBITAK 2209-A** undergraduate research proposal on explainable visual/multimodal forgery analysis (under review).
+At **[DIYAK](https://github.com/diyak-firat)** (NLP &amp; AI Research Club), I coordinate weekly paper readings, critical literature breakdowns, and code-level replications. Alongside club work, I submitted a **TUBITAK 2209-A** undergraduate research proposal on Explainable AI (XAI) (under review).
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-papers-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-papers-light.svg" /><img src="assets/svg/btn-papers-dark.svg" alt="Selected Paper Notes (5)" width="320" height="32" align="absmiddle" /></picture></summary>

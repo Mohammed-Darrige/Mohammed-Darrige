@@ -20,5 +20,5 @@
   <text x="450" y="132" class="sans" font-size="15" fill="#A1A7B8">· I-JEPA (Latent prediction &amp; EMA)</text>
   <text x="450" y="156" class="sans" font-size="15" fill="#A1A7B8">· Attention Is All You Need · WSP</text>
   <rect x="450" y="176" width="352" height="42" rx="8" fill="#15192A" stroke="#1E2230" />
-  <text x="464" y="202" class="sans" font-size="14" font-weight="600" fill="#F4F4F5">TUBITAK 2209-A: Forgery XAI (Under Review)</text>
+  <text x="464" y="202" class="sans" font-size="14" font-weight="600" fill="#F4F4F5">TUBITAK 2209-A: Explainable AI (Under Review)</text>
 </svg>

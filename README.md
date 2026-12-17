@@ -28,8 +28,9 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
   <a href="#track-01--nlp--retrieval">Track 01: NLP &amp; Retrieval</a> ·
   <a href="#track-02--computer-vision">Track 02: Computer Vision</a> ·
   <a href="#track-03--speech--decision-ai">Track 03: Speech &amp; Decision AI</a> ·
+  <a href="#competitions--applied-experience">Competitions &amp; Experience</a> ·
   <a href="#research--diyak">Research &amp; DIYAK</a> ·
-  <a href="#tech-stack--foundations">Tech Stack</a>
+  <a href="#tech-stack--certifications">Tech Stack</a>
 </p>
 
 ---
@@ -59,7 +60,6 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
 </p>
 
 [GitHub Repo](https://github.com/Mohammed-Darrige/all-in-the-mask-tr) · [arXiv:2502.03793](https://arxiv.org/abs/2502.03793) · `PyTorch` · `Transformers` · `GitHub Actions`
-- **TEKNOFEST x Trendyol E-Commerce Hackathon 2026 (Kaggle Stage):** Ranked `110 / 377` teams (`Top 30%`) in Turkish semantic search-product relevance matching.
 
 ---
 
@@ -76,8 +76,6 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
 </p>
 
 [GitHub Repo](https://github.com/Mohammed-Darrige/neural-style-transfer) · [Live Demo](https://darrige.tech/projects/neural-style-lab) · [Artoria Dataset (2-person ML course project)](https://www.kaggle.com/datasets/h7alasaleh/artoria-dataset) · `PyTorch` · `Diffusers / LoRA`
-- **TEKNOFEST 2026 Industrial Robotics (APEX Team):** Interdisciplinary autonomous load-carrying robot (LiDAR/ROS2, PLC, operator control + computer vision); passed PDR (`85.33`) to the mobility video stage. Built OpenCV camera modules for QR detection, line tracking, and precise final approach.
-- **TEKNOFEST 2027 Air Defense Systems (In Preparation):** Responsible for training and evaluating robust real-time computer vision detection models.
 
 ---
 
@@ -106,7 +104,6 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
 </p>
 
 [GitHub Repo](https://github.com/Mohammed-Darrige/ai-akinator) · [Live Demo](https://darrige.tech/projects/ai-akinator) · Deterministic 2-step information-gain engine (110 targets, 90 TR/EN/AR questions)
-- **Alfa Asistans (Jul-Aug 2026) - Deep Learning &amp; AI Intern:** Built a Turkish multimodal emotion recognition pipeline (`Wav2Vec2` + `BERTurk`) with a data quality gate and speaker-disjoint evaluation splits.
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/btn-benchmarks-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/btn-benchmarks-light.svg" /><img src="assets/svg/btn-benchmarks-dark.svg" alt="Benchmarks and Engineering Details" width="320" height="32" align="absmiddle" /></picture></summary>
@@ -117,6 +114,22 @@ Third-year Artificial Intelligence and Data Engineering undergraduate at **Firat
 - **Bayesian Akinator v4:** `330/330` simulated runs in `7.11` average questions (`4.96 ms` mean selection time, zero turn-time LLM calls).
 
 </details>
+
+---
+
+## Competitions &amp; Applied Experience
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/svg/competitions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/svg/competitions-light.svg" />
+    <img src="assets/svg/competitions-dark.svg" alt="Competitions and Applied Experience diagram" width="100%" />
+  </picture>
+</p>
+
+- **Interdisciplinary Robotics &amp; Defense CV:** **APEX Team (TEKNOFEST 2026 Industrial Robotics)** passed PDR (`85.33`) to the mobility video stage (LiDAR/ROS2, PLC, operator control + OpenCV camera modules for QR detection, line tracking, and final approach); currently responsible for training and evaluating robust real-time computer vision detection models for **TEKNOFEST 2027 Air Defense Systems** (in preparation).
+- **Industry Internship - Alfa Asistans (Jul-Aug 2026):** Deep Learning &amp; AI Intern; built a Turkish multimodal emotion recognition pipeline (`Wav2Vec2` + `BERTurk`) with a data quality gate and speaker-disjoint evaluation splits.
+- **Kaggle Notebooks Expert ([muhammedderric](https://www.kaggle.com/muhammedderric)) &amp; Competitive ML:** Code-first foundation across 17+ public notebooks and 3 datasets (`4.9k+` downloads). **1st Place** in Datathon 2026 (Teknofest Club; broke a ~70% plateau to 78% via data-centric label-noise analysis), **4th / 29** in FEBITEK Datathon, and active competitor across national and global challenges including **TEKNOFEST x Trendyol E-Commerce Hackathon 2026**, **Name That LLM**, **Gemma 4 Good Hackathon**, and **Gemma 4 Developer Agent Paper**.
 
 ---
 
@@ -145,7 +158,7 @@ At **[DIYAK](https://github.com/diyak-firat)** (NLP &amp; AI Research Club), I c
 
 ---
 
-## Tech Stack &amp; Foundations
+## Tech Stack &amp; Certifications
 
 <p align="center">
   <picture>
@@ -155,6 +168,5 @@ At **[DIYAK](https://github.com/diyak-firat)** (NLP &amp; AI Research Club), I c
   </picture>
 </p>
 
-- **Kaggle Notebooks Expert ([muhammedderric](https://www.kaggle.com/muhammedderric)):** Hands-on foundation built by writing data science, EDA, tabular ML, NLP, and computer vision code from scratch across 17+ public notebooks and 3 datasets (`4.9k+` downloads). **1st Place** in Datathon 2026 (Teknofest Club; broke a ~70% plateau to 78% via data-centric label-noise analysis) and **4th / 29** in FEBITEK Datathon.
 - **Certifications:** DeepLearning.AI TensorFlow Developer Specialization · Google Introduction to Git and GitHub · BTK Akademi Python Programming Language.
 - **Languages:** Arabic (native) · Turkish (full professional) · English (working proficiency).

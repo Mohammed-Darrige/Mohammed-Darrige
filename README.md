@@ -168,5 +168,5 @@ At **[DIYAK](https://github.com/diyak-firat)** (NLP &amp; AI Research Club), I c
   </picture>
 </p>
 
-- **Certifications:** DeepLearning.AI TensorFlow Developer Specialization · Google Introduction to Git and GitHub · BTK Akademi Python Programming Language.
+- **Certifications:** DeepLearning.AI Machine Learning Specialization · DeepLearning.AI TensorFlow Developer Specialization · Google Introduction to Git and GitHub · BTK Akademi Python Programming Language.
 - **Languages:** Arabic (native) · Turkish (full professional) · English (working proficiency).

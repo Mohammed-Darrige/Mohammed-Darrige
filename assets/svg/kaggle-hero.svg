@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 125" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="slash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#0F172A" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="txt">
+      <text x="450" y="64" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="42" font-weight="800">Mohammed Darrige</text>
+    </clipPath>
+    <style>
+      .sweep { animation: sweep 5s ease-in-out infinite; }
+      @keyframes sweep {
+        0%, 80% { transform: translateX(-220px) skewX(-24deg); }
+        97%, 100% { transform: translateX(980px) skewX(-24deg); }
+      }
+    </style>
+  </defs>
+  <rect width="900" height="125" rx="14" fill="url(#bg)"/>
+  <text x="450" y="64" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Mohammed Darrige</text>
+  <g clip-path="url(#txt)">
+    <rect class="sweep" x="0" y="18" width="95" height="62" fill="url(#slash)"/>
+  </g>
+  <text x="450" y="96" text-anchor="middle" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="500" fill="#CBD5E1">Kaggle Notebooks Expert  |  AI Researcher  |  DIYAK Co-Founder</text>
+</svg>

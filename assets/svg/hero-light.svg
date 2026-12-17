@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-label="Mohammed Darrige - Deep Learning, NLP, Computer Vision, Multimodal AI">
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <rect x="0.5" y="0.5" width="839" height="155" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
+  <rect x="28" y="28" width="4" height="100" rx="2" fill="#E10600" />
+  <text x="48" y="46" class="mono" font-size="13" font-weight="700" fill="#E10600" letter-spacing="1.2">FIRAT UNIVERSITY · CO-FOUNDER &amp; RESEARCH LEAD @DIYAK-FIRAT · KAGGLE NOTEBOOKS EXPERT</text>
+  <text x="48" y="90" class="sans" font-size="36" font-weight="800" fill="#090B14" letter-spacing="-0.5">Mohammed Darrige</text>
+  <text x="48" y="122" class="sans" font-size="16" font-weight="500" fill="#525866">Deep Learning · NLP &amp; Retrieval · Computer Vision · Multimodal AI</text>
+  <g transform="translate(724, 38)">
+    <rect width="80" height="80" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+    <path d="M20 20 H42 C54 20 62 28 62 40 C62 52 54 60 42 60 H20 Z" fill="none" stroke="#090B14" stroke-width="5" />
+    <line x1="20" y1="40" x2="52" y2="40" stroke="#E10600" stroke-width="4" />
+  </g>
+</svg>

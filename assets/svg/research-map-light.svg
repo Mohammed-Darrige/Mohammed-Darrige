@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 256" width="840" height="256" role="img" aria-label="Research and DIYAK 2-track map">
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <rect x="0.5" y="0.5" width="839" height="255" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
+
+  <rect x="20" y="20" width="388" height="216" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="38" y="48" class="mono" font-size="13" font-weight="700" fill="#E10600" letter-spacing="1.0">TRACK 1 · CODE REPLICATION</text>
+  <rect x="38" y="68" width="352" height="60" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="52" y="94" class="sans" font-size="16" font-weight="700" fill="#090B14">It's All in The [MASK]</text>
+  <text x="52" y="116" class="mono" font-size="13" fill="#525866">arXiv:2502.03793 · MLM-head ATP</text>
+  <line x1="214" y1="128" x2="214" y2="152" stroke="#E10600" stroke-width="2" />
+  <polygon points="209,148 219,148 214,156" fill="#E10600" />
+  <rect x="38" y="158" width="352" height="60" rx="8" fill="#FDECEC" stroke="#E10600" />
+  <text x="52" y="184" class="sans" font-size="16" font-weight="700" fill="#090B14">all-in-the-mask-tr (GitHub)</text>
+  <text x="52" y="206" class="sans" font-size="14" fill="#525866">ModernBERT-TR · TabiBERT · BERTurk</text>
+
+  <rect x="432" y="20" width="388" height="216" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="450" y="48" class="mono" font-size="13" font-weight="700" fill="#E10600" letter-spacing="1.0">TRACK 2 · DIYAK &amp; RESEARCH</text>
+  <text x="450" y="82" class="sans" font-size="16" font-weight="700" fill="#090B14">Selected Papers Studied</text>
+  <text x="450" y="108" class="sans" font-size="15" fill="#525866">· DeepSeek-R1 (GRPO &amp; RL limits)</text>
+  <text x="450" y="132" class="sans" font-size="15" fill="#525866">· I-JEPA (Latent prediction &amp; EMA)</text>
+  <text x="450" y="156" class="sans" font-size="15" fill="#525866">· Attention Is All You Need · WSP</text>
+  <rect x="450" y="176" width="352" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="464" y="202" class="sans" font-size="14" font-weight="600" fill="#090B14">TUBITAK 2209-A: Forgery XAI (Under Review)</text>
+</svg>

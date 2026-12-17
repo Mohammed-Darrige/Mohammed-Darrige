@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" width="840" height="112" role="img" aria-label="Turkish Customer NLU RAG - Calibrated Abstention">
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <rect x="0.5" y="0.5" width="839" height="111" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+  <rect x="18" y="20" width="4" height="72" rx="2" fill="#E10600" />
+  <text x="34" y="35" class="mono" font-size="12" font-weight="700" fill="#525866" letter-spacing="0.9">TRACK 01 · NLP &amp; RETRIEVAL</text>
+  <text x="34" y="65" class="sans" font-size="21" font-weight="800" fill="#090B14">Turkish Customer NLU RAG</text>
+  <text x="34" y="92" class="sans" font-size="15" font-weight="500" fill="#525866">Hybrid dense + Turkish tsvector RRF with 2-stage rerank</text>
+  <rect x="598" y="32" width="222" height="48" rx="10" fill="#FDECEC" stroke="#E10600" />
+  <text x="709" y="61" class="sans" font-size="16" font-weight="700" fill="#E10600" text-anchor="middle">Calibrated Abstention</text>
+</svg>

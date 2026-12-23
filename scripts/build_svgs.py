@@ -375,6 +375,56 @@ def svg_competitions(t: dict[str, str]) -> str:
 </svg>"""
 
 
+RESEARCH_PILLARS = [
+    (
+        "DIYAK · CO-FOUNDER",
+        "R&D Coordinator",
+        "Weekly paper breakdowns",
+        "& open code replications",
+    ),
+    (
+        "GRANT PROPOSAL",
+        "TUBITAK 2209-A · XAI",
+        "Explainable AI study",
+        "Status: Under Review",
+    ),
+    (
+        "PAPER STUDY TRACK",
+        "6 Deep Paper Notes",
+        "V-JEPA 2 · I-JEPA · R1",
+        "[MASK] · Transformer · WSP",
+    ),
+]
+
+
+def svg_research_snapshot(t: dict[str, str]) -> str:
+    """Balanced 3-column Research & DIYAK snapshot (840x154), zero Track 1/2 clash."""
+    cols: list[str] = []
+    col_w = 260
+    gap = 12
+    start_x = 18
+    for i, (kicker, title, l1, l2) in enumerate(RESEARCH_PILLARS):
+        cx = start_x + i * (col_w + gap)
+        check_fit(kicker, 10.5, col_w - 28, kind="mono", bold=True, letter_spacing=0.6)
+        check_fit(title, 15.0, col_w - 28, kind="sans", bold=True)
+        check_fit(l1, 12.5, col_w - 28, kind="sans", bold=False)
+        check_fit(l2, 12.5, col_w - 28, kind="sans", bold=False)
+        cols.append(
+            f'  <rect x="{cx}" y="18" width="{col_w}" height="118" rx="12" fill="{t["panel"]}" stroke="{t["border"]}" />\n'
+            f'  <rect x="{cx + 16}" y="34" width="3" height="16" rx="1.5" fill="{t["accent"]}" />\n'
+            f'  <text x="{cx + 27}" y="46" class="mono" font-size="10.5" font-weight="700" fill="{t["accent_text"]}" letter-spacing="0.6">{esc(kicker)}</text>\n'
+            f'  <text x="{cx + 16}" y="76" class="sans" font-size="15" font-weight="700" fill="{t["text"]}">{esc(title)}</text>\n'
+            f'  <text x="{cx + 16}" y="99" class="sans" font-size="12.5" font-weight="500" fill="{t["muted"]}">{esc(l1)}</text>\n'
+            f'  <text x="{cx + 16}" y="117" class="sans" font-size="12.5" font-weight="500" fill="{t["muted"]}">{esc(l2)}</text>'
+        )
+    joined_cols = "\n".join(cols)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 154" width="840" height="154" role="img" aria-label="Research and DIYAK: Co-Founder and R&amp;D Coordinator, TUBITAK 2209-A Explainable AI Under Review, 6 Deep Technical Paper Notes including V-JEPA 2, I-JEPA, DeepSeek-R1, MASK, Transformer, WSP">
+  <style>.sans {{ font-family: {FONT_SANS}; }} .mono {{ font-family: {FONT_MONO}; }}</style>
+  <rect x="0.5" y="0.5" width="839" height="153" rx="14" fill="{t['canvas']}" stroke="{t['border']}" />
+{joined_cols}
+</svg>"""
+
+
 def main() -> None:
     outs: list[Path] = []
     for tn, th in THEMES.items():
@@ -389,6 +439,7 @@ def main() -> None:
                 write_svg(f"{stem}-{tn}.svg", svg_pill(th, label, w, height=30, accent_border=True))
             )
         outs.append(write_svg(f"competitions-{tn}.svg", svg_competitions(th)))
+        outs.append(write_svg(f"research-snapshot-{tn}.svg", svg_research_snapshot(th)))
     print(f"Generated {len(outs)} SVGs (max {max(p.stat().st_size for p in outs)} bytes)")
 
 

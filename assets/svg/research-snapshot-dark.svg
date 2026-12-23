@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 154" width="840" height="154" role="img" aria-label="Research and DIYAK: Co-Founder and R&amp;D Coordinator, TUBITAK 2209-A Explainable AI Under Review, 6 Deep Technical Paper Notes including V-JEPA 2, I-JEPA, DeepSeek-R1, MASK, Transformer, WSP">
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <rect x="0.5" y="0.5" width="839" height="153" rx="14" fill="#090B14" stroke="#1E2230" />
+  <rect x="18" y="18" width="260" height="118" rx="12" fill="#0F1322" stroke="#1E2230" />
+  <rect x="34" y="34" width="3" height="16" rx="1.5" fill="#E10600" />
+  <text x="45" y="46" class="mono" font-size="10.5" font-weight="700" fill="#F87171" letter-spacing="0.6">DIYAK · CO-FOUNDER</text>
+  <text x="34" y="76" class="sans" font-size="15" font-weight="700" fill="#F4F4F5">R&amp;D Coordinator</text>
+  <text x="34" y="99" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">Weekly paper breakdowns</text>
+  <text x="34" y="117" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">&amp; open code replications</text>
+  <rect x="290" y="18" width="260" height="118" rx="12" fill="#0F1322" stroke="#1E2230" />
+  <rect x="306" y="34" width="3" height="16" rx="1.5" fill="#E10600" />
+  <text x="317" y="46" class="mono" font-size="10.5" font-weight="700" fill="#F87171" letter-spacing="0.6">GRANT PROPOSAL</text>
+  <text x="306" y="76" class="sans" font-size="15" font-weight="700" fill="#F4F4F5">TUBITAK 2209-A · XAI</text>
+  <text x="306" y="99" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">Explainable AI study</text>
+  <text x="306" y="117" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">Status: Under Review</text>
+  <rect x="562" y="18" width="260" height="118" rx="12" fill="#0F1322" stroke="#1E2230" />
+  <rect x="578" y="34" width="3" height="16" rx="1.5" fill="#E10600" />
+  <text x="589" y="46" class="mono" font-size="10.5" font-weight="700" fill="#F87171" letter-spacing="0.6">PAPER STUDY TRACK</text>
+  <text x="578" y="76" class="sans" font-size="15" font-weight="700" fill="#F4F4F5">6 Deep Paper Notes</text>
+  <text x="578" y="99" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">V-JEPA 2 · I-JEPA · R1</text>
+  <text x="578" y="117" class="sans" font-size="12.5" font-weight="500" fill="#A1A7B8">[MASK] · Transformer · WSP</text>
+</svg>

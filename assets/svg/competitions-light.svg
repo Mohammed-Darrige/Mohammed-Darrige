@@ -1,36 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 224" width="840" height="224" role="img" aria-label="Competitions and Applied Experience diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" width="840" height="336" role="img" aria-label="Competitions and Applied Experience: APEX TEKNOFEST 2026, TEKNOFEST 2027 Air Defense, Alfa Asistans Internship, Datathon 2026 1st Place, TEKNOFEST Club Project Writing 2nd Place Team CreaDive DamlaTerazi, FEBITEK 4th of 29, Kaggle Notebooks Expert">
   <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-  <rect x="0.5" y="0.5" width="839" height="223" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
+  <rect x="0.5" y="0.5" width="839" height="335" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
 
-  <!-- Left Panel: Team & Industry -->
-  <rect x="18" y="18" width="394" height="188" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
-  <text x="34" y="44" class="mono" font-size="12" font-weight="700" fill="#E10600" letter-spacing="1.0">TEAM &amp; INDUSTRY</text>
+  <rect x="18" y="16" width="394" height="248" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="34" y="40" class="mono" font-size="11.5" font-weight="700" fill="#B91C1C" letter-spacing="0.8">TEAM &amp; INDUSTRY</text>
 
-  <rect x="34" y="58" width="362" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
-  <text x="48" y="77" class="sans" font-size="14" font-weight="700" fill="#090B14">TEKNOFEST 2026 · APEX Robotics</text>
-  <text x="48" y="93" class="sans" font-size="12" fill="#525866">85.33 PDR · OpenCV QR &amp; line tracking</text>
+  <rect x="428" y="16" width="394" height="248" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="444" y="40" class="mono" font-size="11.5" font-weight="700" fill="#B91C1C" letter-spacing="0.8">COMPETITIVE ML &amp; AWARDS</text>
 
-  <rect x="34" y="106" width="362" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
-  <text x="48" y="125" class="sans" font-size="14" font-weight="700" fill="#090B14">TEKNOFEST 2027 · Air Defense</text>
-  <text x="48" y="141" class="sans" font-size="12" fill="#525866">Real-time CV model training · in preparation</text>
+  <rect x="32.0" y="54.0" width="366.0" height="62.0" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="46.0" y="81.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">TEKNOFEST 2026 · APEX Robotics</text>
+  <text x="46.0" y="103.0" class="sans" font-size="12" font-weight="500" fill="#525866">85.33 PDR · ROS2, LiDAR &amp; OpenCV vision</text>
+  <rect x="32.0" y="122.0" width="366.0" height="62.0" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="46.0" y="149.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">TEKNOFEST 2027 · Air Defense</text>
+  <text x="46.0" y="171.0" class="sans" font-size="12" font-weight="500" fill="#525866">Real-time CV detection · in preparation</text>
+  <rect x="32.0" y="190.0" width="366.0" height="62.0" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="46.0" y="217.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">Alfa Asistans · DL &amp; AI Intern</text>
+  <text x="46.0" y="239.0" class="sans" font-size="12" font-weight="500" fill="#525866">Jul–Aug 2026 · Wav2Vec2 + BERTurk fusion</text>
+  <rect x="442.0" y="54.0" width="366.0" height="62.0" rx="8" fill="#FEF2F2" stroke="#E10600" />
+  <text x="456.0" y="81.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">Datathon 2026</text>
+  <rect x="719.0" y="66.0" width="77" height="22" rx="6" fill="#FAFAFA" stroke="#E10600" />
+  <text x="757.5" y="80.8" class="mono" font-size="10" font-weight="700" fill="#B91C1C" text-anchor="middle">1ST PLACE</text>
+  <text x="456.0" y="103.0" class="sans" font-size="12" font-weight="500" fill="#525866">Teknofest Club · ~70% to 78% data leap</text>
+  <rect x="442.0" y="122.0" width="366.0" height="62.0" rx="8" fill="#FEF2F2" stroke="#E10600" />
+  <text x="456.0" y="149.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">TEKNOFEST Project Writing</text>
+  <rect x="719.0" y="134.0" width="77" height="22" rx="6" fill="#FAFAFA" stroke="#E10600" />
+  <text x="757.5" y="148.8" class="mono" font-size="10" font-weight="700" fill="#B91C1C" text-anchor="middle">2ND PLACE</text>
+  <text x="456.0" y="171.0" class="sans" font-size="12" font-weight="500" fill="#525866">CreaDive · DamlaTerazi (AgriTech PDR)</text>
+  <rect x="442.0" y="190.0" width="366.0" height="62.0" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="456.0" y="217.0" class="sans" font-size="13.5" font-weight="700" fill="#090B14">FEBITEK Datathon</text>
+  <rect x="726.0" y="202.0" width="70" height="22" rx="6" fill="#FFFFFF" stroke="#D4D4D8" />
+  <text x="761.0" y="216.8" class="mono" font-size="10" font-weight="700" fill="#525866" text-anchor="middle">4TH / 29</text>
+  <text x="456.0" y="239.0" class="sans" font-size="12" font-weight="500" fill="#525866">Data-centric tabular &amp; competitive ML</text>
 
-  <rect x="34" y="154" width="362" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
-  <text x="48" y="173" class="sans" font-size="14" font-weight="700" fill="#090B14">Alfa Asistans · DL &amp; AI Intern</text>
-  <text x="48" y="189" class="sans" font-size="12" fill="#525866">Wav2Vec2 + BERTurk multimodal fusion</text>
-
-  <!-- Right Panel: Competitive ML & Kaggle -->
-  <rect x="428" y="18" width="394" height="188" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
-  <text x="444" y="44" class="mono" font-size="12" font-weight="700" fill="#E10600" letter-spacing="1.0">COMPETITIVE ML &amp; KAGGLE</text>
-
-  <rect x="444" y="58" width="362" height="42" rx="8" fill="#FDECEC" stroke="#E10600" />
-  <text x="458" y="77" class="sans" font-size="14" font-weight="700" fill="#090B14">Datathon 2026 · 1st Place</text>
-  <text x="458" y="93" class="sans" font-size="12" fill="#525866">Teknofest Club · ~70% to 78% data leap</text>
-
-  <rect x="444" y="106" width="362" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
-  <text x="458" y="125" class="sans" font-size="14" font-weight="700" fill="#090B14">FEBITEK Datathon · 4th / 29</text>
-  <text x="458" y="141" class="sans" font-size="12" fill="#525866">Data-centric competitive ML</text>
-
-  <rect x="444" y="154" width="362" height="42" rx="8" fill="#F4F4F6" stroke="#E4E4E7" />
-  <text x="458" y="173" class="sans" font-size="14" font-weight="700" fill="#090B14">Selected Kaggle Competitions</text>
-  <text x="458" y="189" class="sans" font-size="12" fill="#525866">Trendyol E-Com · Name That LLM · Gemma 4</text>
+  <rect x="18" y="274" width="804" height="46" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <rect x="18" y="284" width="3" height="26" rx="1.5" fill="#E10600" />
+  <text x="34" y="294" class="sans" font-size="13" font-weight="700" fill="#090B14">Kaggle Notebooks Expert · 17+ public notebooks · 3 datasets (4.9k+ downloads)</text>
+  <text x="34" y="311" class="sans" font-size="12" font-weight="500" fill="#525866">Challenges: TEKNOFEST x Trendyol E-Com 2026 · Name That LLM · Gemma 4</text>
 </svg>

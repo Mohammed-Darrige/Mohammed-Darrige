@@ -294,6 +294,87 @@ def svg_bento_card(
 </svg>"""
 
 
+def _render_comp_card(
+    t: dict[str, str],
+    x: float,
+    y: float,
+    w: float,
+    h: float,
+    title: str,
+    subtitle: str,
+    badge: str | None = None,
+    highlight: bool = False,
+) -> str:
+    """Render one competition/experience row card with optional right-aligned rank pill."""
+    fill = t["accent_soft"] if highlight else t["pill"]
+    stroke = t["accent"] if highlight else t["border"]
+    badge_svg = ""
+    title_max = w - 28
+    if badge:
+        bw = round(len(badge) * 10.0 * 0.68 + 16)
+        bx = x + w - 12 - bw
+        by = y + 12
+        b_fill = t["canvas"] if highlight else t["panel"]
+        b_stroke = t["accent"] if highlight else t["line"]
+        b_text = t["accent_text"] if highlight else t["muted"]
+        badge_svg = (
+            f'\n  <rect x="{bx:.1f}" y="{by:.1f}" width="{bw}" height="22" rx="6" fill="{b_fill}" stroke="{b_stroke}" />'
+            f'\n  <text x="{bx + bw / 2:.1f}" y="{by + 14.8:.1f}" class="mono" font-size="10" font-weight="700" fill="{b_text}" text-anchor="middle">{esc(badge)}</text>'
+        )
+        title_max = w - 28 - bw - 8
+    check_fit(title, 13.5, title_max, kind="sans", bold=True, safety_margin=4)
+    check_fit(subtitle, 12.0, w - 28, kind="sans", bold=False, safety_margin=8)
+    return (
+        f'  <rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="8" fill="{fill}" stroke="{stroke}" />'
+        f'\n  <text x="{x + 14:.1f}" y="{y + 27:.1f}" class="sans" font-size="13.5" font-weight="700" fill="{t["text"]}">{esc(title)}</text>'
+        f'{badge_svg}'
+        f'\n  <text x="{x + 14:.1f}" y="{y + 49:.1f}" class="sans" font-size="12" font-weight="500" fill="{t["muted"]}">{esc(subtitle)}</text>'
+    )
+
+
+def svg_competitions(t: dict[str, str]) -> str:
+    """Balanced 3x3 + full-width Kaggle footer diagram (840x336)."""
+    left_cards = [
+        ("TEKNOFEST 2026 · APEX Robotics", "85.33 PDR · ROS2, LiDAR & OpenCV vision", None, False),
+        ("TEKNOFEST 2027 · Air Defense", "Real-time CV detection · in preparation", None, False),
+        ("Alfa Asistans · DL & AI Intern", "Jul–Aug 2026 · Wav2Vec2 + BERTurk fusion", None, False),
+    ]
+    right_cards = [
+        ("Datathon 2026", "Teknofest Club · ~70% to 78% data leap", "1ST PLACE", True),
+        ("TEKNOFEST Project Writing", "CreaDive · DamlaTerazi (AgriTech PDR)", "2ND PLACE", True),
+        ("FEBITEK Datathon", "Data-centric tabular & competitive ML", "4TH / 29", False),
+    ]
+    kaggle_l1 = "Kaggle Notebooks Expert · 17+ public notebooks · 3 datasets (4.9k+ downloads)"
+    kaggle_l2 = "Challenges: TEKNOFEST x Trendyol E-Com 2026 · Name That LLM · Gemma 4"
+    check_fit(kaggle_l1, 13.0, 776, kind="sans", bold=True)
+    check_fit(kaggle_l2, 12.0, 776, kind="sans", bold=False)
+
+    cards_svg: list[str] = []
+    for i, (title, sub, badge, hl) in enumerate(left_cards):
+        cards_svg.append(_render_comp_card(t, 32, 54 + i * 68, 366, 62, title, sub, badge, hl))
+    for i, (title, sub, badge, hl) in enumerate(right_cards):
+        cards_svg.append(_render_comp_card(t, 442, 54 + i * 68, 366, 62, title, sub, badge, hl))
+    joined_cards = "\n".join(cards_svg)
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" width="840" height="336" role="img" aria-label="Competitions and Applied Experience: APEX TEKNOFEST 2026, TEKNOFEST 2027 Air Defense, Alfa Asistans Internship, Datathon 2026 1st Place, TEKNOFEST Club Project Writing 2nd Place Team CreaDive DamlaTerazi, FEBITEK 4th of 29, Kaggle Notebooks Expert">
+  <style>.sans {{ font-family: {FONT_SANS}; }} .mono {{ font-family: {FONT_MONO}; }}</style>
+  <rect x="0.5" y="0.5" width="839" height="335" rx="14" fill="{t['canvas']}" stroke="{t['border']}" />
+
+  <rect x="18" y="16" width="394" height="248" rx="12" fill="{t['panel']}" stroke="{t['border']}" />
+  <text x="34" y="40" class="mono" font-size="11.5" font-weight="700" fill="{t['accent_text']}" letter-spacing="0.8">TEAM &amp; INDUSTRY</text>
+
+  <rect x="428" y="16" width="394" height="248" rx="12" fill="{t['panel']}" stroke="{t['border']}" />
+  <text x="444" y="40" class="mono" font-size="11.5" font-weight="700" fill="{t['accent_text']}" letter-spacing="0.8">COMPETITIVE ML &amp; AWARDS</text>
+
+{joined_cards}
+
+  <rect x="18" y="274" width="804" height="46" rx="10" fill="{t['panel']}" stroke="{t['border']}" />
+  <rect x="18" y="284" width="3" height="26" rx="1.5" fill="{t['accent']}" />
+  <text x="34" y="294" class="sans" font-size="13" font-weight="700" fill="{t['text']}">{esc(kaggle_l1)}</text>
+  <text x="34" y="311" class="sans" font-size="12" font-weight="500" fill="{t['muted']}">{esc(kaggle_l2)}</text>
+</svg>"""
+
+
 def main() -> None:
     outs: list[Path] = []
     for tn, th in THEMES.items():
@@ -307,6 +388,7 @@ def main() -> None:
             outs.append(
                 write_svg(f"{stem}-{tn}.svg", svg_pill(th, label, w, height=30, accent_border=True))
             )
+        outs.append(write_svg(f"competitions-{tn}.svg", svg_competitions(th)))
     print(f"Generated {len(outs)} SVGs (max {max(p.stat().st_size for p in outs)} bytes)")
 
 

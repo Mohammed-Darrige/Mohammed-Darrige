@@ -425,6 +425,43 @@ def svg_research_snapshot(t: dict[str, str]) -> str:
 </svg>"""
 
 
+TOOL_ROWS = [
+    ("CORE & DEEP LEARNING", ["Python", "PyTorch", "TensorFlow", "Hugging Face", "Transformers", "Diffusers / LoRA"]),
+    ("VISION, DATA & AUDIO", ["OpenCV", "NumPy", "Pandas", "Scikit-learn", "Matplotlib", "Whisper / TTS"]),
+    ("SYSTEMS & INFRA", ["Jupyter", "Git", "GitHub", "Docker", "PostgreSQL", "GitHub Actions"]),
+]
+
+
+def svg_tools(t: dict[str, str]) -> str:
+    """Unified Tech Stack SVG (840x248) matching exact brand palette and transparent canvas."""
+    parts: list[str] = []
+    pill_w = 126
+    pill_h = 38
+    gap = 7
+    start_x = 24
+    for r_idx, (group_label, tools) in enumerate(TOOL_ROWS):
+        hy = 30 + r_idx * 78
+        py = hy + 10
+        check_fit(group_label, 11.5, 420, kind="mono", bold=True, letter_spacing=0.9)
+        parts.append(
+            f'  <text x="{start_x}" y="{hy}" class="mono" font-size="11.5" font-weight="700" fill="{t["accent_text"]}" letter-spacing="0.9">{esc(group_label)}</text>'
+        )
+        for c_idx, tool in enumerate(tools):
+            tx = start_x + c_idx * (pill_w + gap)
+            fs = 12.0 if len(tool) >= 14 else 13.0
+            check_fit(tool, fs, pill_w - 6, kind="sans", bold=False, safety_margin=4)
+            parts.append(
+                f'  <rect x="{tx}" y="{py}" width="{pill_w}" height="{pill_h}" rx="8" fill="{t["pill"]}" stroke="{t["border"]}" />\n'
+                f'  <text x="{tx + pill_w / 2:.1f}" y="{py + 23.5:.1f}" class="sans" font-size="{fs}" font-weight="600" fill="{t["text"]}" text-anchor="middle">{esc(tool)}</text>'
+            )
+    body = "\n".join(parts)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="840" height="248" role="img" aria-label="Tech Stack 18 Tools: Python, PyTorch, TensorFlow, Hugging Face, Transformers, Diffusers LoRA, OpenCV, NumPy, Pandas, Scikit-learn, Matplotlib, Whisper TTS, Jupyter, Git, GitHub, Docker, PostgreSQL, GitHub Actions">
+  <style>.sans {{ font-family: {FONT_SANS}; }} .mono {{ font-family: {FONT_MONO}; }}</style>
+  <rect x="0.5" y="0.5" width="839" height="247" rx="14" fill="{t['canvas']}" stroke="{t['border']}" />
+{body}
+</svg>"""
+
+
 def main() -> None:
     outs: list[Path] = []
     for tn, th in THEMES.items():
@@ -440,6 +477,7 @@ def main() -> None:
             )
         outs.append(write_svg(f"competitions-{tn}.svg", svg_competitions(th)))
         outs.append(write_svg(f"research-snapshot-{tn}.svg", svg_research_snapshot(th)))
+        outs.append(write_svg(f"tools-{tn}.svg", svg_tools(th)))
     print(f"Generated {len(outs)} SVGs (max {max(p.stat().st_size for p in outs)} bytes)")
 
 

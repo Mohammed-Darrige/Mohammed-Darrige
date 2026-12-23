@@ -1,28 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-label="Mohammed Darrige - Deep Learning, NLP, Computer Vision, Multimodal AI">
-  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: pulseDot 4.8s ease-in-out infinite; }
+      .pulse-delay { animation: pulseDot 4.8s ease-in-out 2.4s infinite; }
+      @keyframes pulseDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    }
+  </style>
   <rect x="0.5" y="0.5" width="839" height="155" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
 
-  <!-- Left vertical red bar + square dot caps (github_banner motif) -->
   <rect x="26" y="24" width="4" height="4" fill="#E10600" />
   <rect x="26" y="34" width="3" height="88" rx="1.5" fill="#E10600" />
   <rect x="26" y="128" width="4" height="4" fill="#E10600" />
 
-  <!-- Text safely left of x=610 -->
-  <text x="44" y="47" class="mono" font-size="11.5" font-weight="700" fill="#E10600" letter-spacing="0.6">FIRAT UNIVERSITY · CO-FOUNDER &amp; RESEARCH LEAD @DIYAK-FIRAT · KAGGLE EXPERT</text>
-  <text x="44" y="91" class="sans" font-size="36" font-weight="800" fill="#090B14" letter-spacing="-0.5">Mohammed Darrige</text>
-  <text x="44" y="122" class="sans" font-size="16" font-weight="500" fill="#525866">Deep Learning · NLP &amp; Retrieval · Computer Vision · Multimodal AI</text>
+  <text x="44" y="47" class="mono" font-size="11" font-weight="700" fill="#B91C1C" letter-spacing="0.4">FIRAT UNIVERSITY · CO-FOUNDER &amp; RESEARCH LEAD @DIYAK · KAGGLE EXPERT</text>
+  <text x="44" y="92" class="sans" font-size="36" font-weight="800" fill="#090B14" letter-spacing="-0.5">Mohammed Darrige</text>
+  <text x="44" y="122" class="sans" font-size="14.5" font-weight="500" fill="#525866">Deep Learning · NLP &amp; Retrieval · Computer Vision · Multimodal AI</text>
 
-  <!-- Right rising geometric circuit motif (inspired by github_banner.png) -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="620,136 690,136 726,100 778,100 812,66 838,66" stroke="#D4D4D8" stroke-width="1.2" opacity="0.7" />
-    <polyline points="636,124 682,124 718,88 770,88 806,52 838,52" stroke="#D4D4D8" stroke-width="1.4" opacity="0.85" />
-    <polyline points="614,112 674,112 710,76 762,76 798,40 838,40" stroke="#E10600" stroke-width="2.2" />
+    <polyline points="622,136 690,136 726,100 778,100 812,66 838,66" stroke="#D4D4D8" stroke-width="1.2" opacity="0.7" />
+    <polyline points="638,124 682,124 718,88 770,88 806,52 838,52" stroke="#D4D4D8" stroke-width="1.4" opacity="0.85" />
+    <polyline points="616,112 674,112 710,76 762,76 798,40 838,40" stroke="#E10600" stroke-width="2.2" />
     <polyline points="650,98 702,98 730,70 756,70" stroke="#D4D4D8" stroke-width="1" opacity="0.55" />
     <polyline points="722,36 756,36 782,16 838,16" stroke="#D4D4D8" stroke-width="1" opacity="0.5" />
     <line x1="744" y1="14" x2="744" y2="54" stroke="#D4D4D8" stroke-width="1" opacity="0.45" />
   </g>
-  <!-- Tiny square accent nodes -->
-  <rect x="742" y="34" width="5" height="5" fill="#E10600" />
-  <rect x="796" y="38" width="5" height="5" fill="#E10600" />
+  <rect class="pulse" x="741.5" y="33.5" width="5" height="5" fill="#E10600" />
+  <rect class="pulse-delay" x="795.5" y="37.5" width="5" height="5" fill="#E10600" />
   <rect x="708" y="74" width="4" height="4" fill="#090B14" opacity="0.8" />
 </svg>

@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" width="840" height="112" role="img" aria-label="Bayesian Akinator v4 - Zero-LLM Engine">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 164" width="412" height="164" role="img" aria-label="Bayesian Akinator v4 - 2-step information-gain engine 110 targets · 90 TR/EN/AR Qs">
   <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-  <rect x="0.5" y="0.5" width="839" height="111" rx="12" fill="#0E111D" stroke="#1E2230" />
-  <rect x="18" y="20" width="4" height="72" rx="2" fill="#E10600" />
-  <text x="34" y="35" class="mono" font-size="12" font-weight="700" fill="#A1A7B8" letter-spacing="0.9">TRACK 03 · SPEECH &amp; DECISION AI</text>
-  <text x="34" y="65" class="sans" font-size="21" font-weight="800" fill="#F4F4F5">Bayesian Akinator v4</text>
-  <text x="34" y="92" class="sans" font-size="15" font-weight="500" fill="#A1A7B8">Deterministic 2-step information-gain engine across 110 targets</text>
-  <rect x="598" y="32" width="222" height="48" rx="10" fill="#2A1216" stroke="#E10600" />
-  <text x="709" y="61" class="sans" font-size="16" font-weight="700" fill="#E10600" text-anchor="middle">Zero-LLM Engine</text>
+  <rect x="0.5" y="0.5" width="411" height="163" rx="14" fill="#090B14" stroke="#1E2230" />
+  <rect x="16" y="18" width="3" height="20" rx="1.5" fill="#E10600" />
+
+  <text x="27" y="32" class="mono" font-size="11" font-weight="700" fill="#F87171" letter-spacing="0.6">DECISION AI</text>
+  <text x="390" y="33" class="sans" font-size="14" font-weight="700" fill="#F87171" text-anchor="end">↗</text>
+
+  <text x="22" y="64" class="sans" font-size="18" font-weight="800" fill="#F4F4F5" letter-spacing="-0.2">Bayesian Akinator v4</text>
+  <text x="22" y="88" class="sans" font-size="13" font-weight="500" fill="#A1A7B8">2-step information-gain engine</text>
+  <text x="22" y="106" class="sans" font-size="13" font-weight="500" fill="#A1A7B8">110 targets · 90 TR/EN/AR Qs</text>
+
+  <rect x="22.0" y="122.0" width="94" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="69.0" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#A1A7B8" text-anchor="middle">330/330 Runs</text>
+  <rect x="123.0" y="122.0" width="81" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="163.5" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#A1A7B8" text-anchor="middle">7.11 Avg Q</text>
+  <rect x="211.0" y="122.0" width="68" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="245.0" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#A1A7B8" text-anchor="middle">Zero-LLM</text>
 </svg>

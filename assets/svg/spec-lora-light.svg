@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" width="840" height="112" role="img" aria-label="Neural Style Transfer - SD 1.5 LoRA · Live">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 164" width="412" height="164" role="img" aria-label="Neural Style Transfer - SD 1.5 img2img with 3 verified rank-4 UNet LoRAs (3.08 MiB)">
   <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-  <rect x="0.5" y="0.5" width="839" height="111" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
-  <rect x="18" y="20" width="4" height="72" rx="2" fill="#E10600" />
-  <text x="34" y="35" class="mono" font-size="12" font-weight="700" fill="#525866" letter-spacing="0.9">TRACK 02 · COMPUTER VISION</text>
-  <text x="34" y="65" class="sans" font-size="21" font-weight="800" fill="#090B14">Neural Style Transfer</text>
-  <text x="34" y="92" class="sans" font-size="15" font-weight="500" fill="#525866">SD 1.5 img2img/txt2img with verified rank-4 UNet LoRA adapters</text>
-  <rect x="598" y="32" width="222" height="48" rx="10" fill="#FDECEC" stroke="#E10600" />
-  <text x="709" y="61" class="sans" font-size="16" font-weight="700" fill="#E10600" text-anchor="middle">SD 1.5 LoRA · Live</text>
+  <rect x="0.5" y="0.5" width="411" height="163" rx="14" fill="#FAFAFA" stroke="#E4E4E7" />
+  <rect x="16" y="18" width="3" height="20" rx="1.5" fill="#E10600" />
+
+  <text x="27" y="32" class="mono" font-size="11" font-weight="700" fill="#B91C1C" letter-spacing="0.6">VISION · LORA</text>
+  <text x="390" y="33" class="sans" font-size="14" font-weight="700" fill="#B91C1C" text-anchor="end">↗</text>
+
+  <text x="22" y="64" class="sans" font-size="18" font-weight="800" fill="#090B14" letter-spacing="-0.2">Neural Style Transfer</text>
+  <text x="22" y="88" class="sans" font-size="13" font-weight="500" fill="#525866">SD 1.5 img2img with 3 verified</text>
+  <text x="22" y="106" class="sans" font-size="13" font-weight="500" fill="#525866">rank-4 UNet LoRAs (3.08 MiB)</text>
+
+  <rect x="22.0" y="122.0" width="62" height="24.0" rx="6" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="53.0" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#525866" text-anchor="middle">PyTorch</text>
+  <rect x="91.0" y="122.0" width="75" height="24.0" rx="6" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="128.5" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#525866" text-anchor="middle">Diffusers</text>
+  <rect x="173.0" y="122.0" width="43" height="24.0" rx="6" fill="#F4F4F6" stroke="#E4E4E7" />
+  <text x="194.5" y="137.8" class="mono" font-size="10.5" font-weight="600" fill="#525866" text-anchor="middle">LoRA</text>
 </svg>

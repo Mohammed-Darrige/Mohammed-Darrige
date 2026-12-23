@@ -46,6 +46,47 @@ CONTACT_PILLS = [
     ("link-email", "Email", 100),
 ]
 
+DEMO_PILLS = [
+    ("demo-lora", "Live · Neural Style Lab", 242),
+    ("demo-voice", "Live · Voice Agent", 202),
+    ("demo-akinator", "Live · Bayesian Akinator", 250),
+]
+
+BENTO_CARDS = [
+    (
+        "spec-voice",
+        "SPEECH · FAILOVER",
+        "Multilingual Voice Agent",
+        "TR/EN/AR voice core with 6-provider",
+        "LLM failover & <1 ms pre-guard",
+        ["Whisper / TTS", "Python", "Docker"],
+    ),
+    (
+        "spec-lora",
+        "VISION · LORA",
+        "Neural Style Transfer",
+        "SD 1.5 img2img with 3 verified",
+        "rank-4 UNet LoRAs (3.08 MiB)",
+        ["PyTorch", "Diffusers", "LoRA"],
+    ),
+    (
+        "spec-akinator",
+        "DECISION AI",
+        "Bayesian Akinator v4",
+        "2-step information-gain engine",
+        "110 targets · 90 TR/EN/AR Qs",
+        ["330/330 Runs", "7.11 Avg Q", "Zero-LLM"],
+    ),
+    (
+        "spec-mask",
+        "NLP · REPLICATION",
+        "It's All in The [MASK] (TR)",
+        "Turkish stance replication of",
+        "arXiv:2502.03793 (ATP vs [CLS])",
+        ["ModernBERT-TR", "TabiBERT", "BERTurk"],
+    ),
+]
+
 
 def esc(v: str) -> str:
     return html.escape(v, quote=True)
@@ -157,12 +198,115 @@ def svg_pill(
 </svg>"""
 
 
+def _render_tag_row(
+    t: dict[str, str],
+    tags: list[str],
+    start_x: float,
+    y: float,
+    max_right: float,
+    font_size: float = 11.0,
+    height: float = 24.0,
+    pad_x: float = 10.0,
+    gap: float = 8.0,
+) -> str:
+    """Render horizontal rounded stack pills and assert they never exceed max_right."""
+    parts: list[str] = []
+    cur_x = start_x
+    for tag in tags:
+        text_w = len(tag) * font_size * 0.60
+        pw = round(text_w + pad_x * 2)
+        if cur_x + pw > max_right:
+            raise ValueError(
+                f"Tag pill overflow: {tag!r} ends at {cur_x + pw:.1f} > max_right={max_right}"
+            )
+        parts.append(
+            f'  <rect x="{cur_x:.1f}" y="{y:.1f}" width="{pw}" height="{height:.1f}" rx="6" fill="{t["pill"]}" stroke="{t["border"]}" />\n'
+            f'  <text x="{cur_x + pw / 2:.1f}" y="{y + height / 2 + 3.8:.1f}" class="mono" font-size="{font_size}" font-weight="600" fill="{t["muted"]}" text-anchor="middle">{esc(tag)}</text>'
+        )
+        cur_x += pw + gap
+    return "\n".join(parts)
+
+
+def svg_flagship_rag(t: dict[str, str]) -> str:
+    """Full-width flagship card (840x128) for Turkish Customer NLU RAG."""
+    kicker = "NLP · RETRIEVAL · FLAGSHIP SYSTEM"
+    title = "Turkish Customer NLU RAG"
+    summary = "Hybrid pgvector HNSW + Turkish tsvector RRF · 2-stage rerank"
+    badge_line1 = "97.1% Recall@5"
+    badge_line2 = "96.0% Abstention"
+    check_fit(kicker, 11.0, 520, kind="mono", bold=True, letter_spacing=0.6)
+    check_fit(title, 22.0, 520, kind="sans", bold=True)
+    check_fit(summary, 13.0, 560, kind="sans", bold=False)
+    check_fit(badge_line1, 14.0, 210, kind="mono", bold=True)
+    check_fit(badge_line2, 12.0, 210, kind="mono", bold=False)
+    tags_svg = _render_tag_row(
+        t, ["PostgreSQL", "Hugging Face", "Docker", "Frozen Eval"], start_x=34, y=88, max_right=590
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-label="Turkish Customer NLU RAG - 97.1% Recall@5 and 96.0% Abstention">
+  <style>.sans {{ font-family: {FONT_SANS}; }} .mono {{ font-family: {FONT_MONO}; }}</style>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="14" fill="{t['canvas']}" stroke="{t['border']}" />
+  <rect x="18" y="20" width="4" height="88" rx="2" fill="{t['accent']}" />
+
+  <text x="34" y="32" class="mono" font-size="11" font-weight="700" fill="{t['accent_text']}" letter-spacing="0.6">{esc(kicker)}</text>
+  <text x="34" y="58" class="sans" font-size="22" font-weight="800" fill="{t['text']}" letter-spacing="-0.3">{esc(title)}</text>
+  <text x="34" y="78" class="sans" font-size="13" font-weight="500" fill="{t['muted']}">{esc(summary)}</text>
+
+{tags_svg}
+
+  <rect x="610" y="30" width="208" height="68" rx="10" fill="{t['accent_soft']}" stroke="{t['accent']}" />
+  <text x="714" y="58" class="mono" font-size="14" font-weight="700" fill="{t['text']}" text-anchor="middle">{esc(badge_line1)}</text>
+  <text x="714" y="80" class="mono" font-size="12" font-weight="600" fill="{t['accent_text']}" text-anchor="middle">{esc(badge_line2)}</text>
+
+  <text x="822" y="22" class="sans" font-size="14" font-weight="700" fill="{t['accent_text']}" text-anchor="end">↗</text>
+</svg>"""
+
+
+def svg_bento_card(
+    t: dict[str, str],
+    kicker: str,
+    title: str,
+    line1: str,
+    line2: str,
+    tags: list[str],
+) -> str:
+    """High-legibility 2x2 Bento card (412x164) with transparent canvas and ↗ affordance."""
+    check_fit(kicker, 11.0, 340, kind="mono", bold=True, letter_spacing=0.6)
+    check_fit(title, 18.0, 366, kind="sans", bold=True)
+    check_fit(line1, 13.0, 366, kind="sans", bold=False)
+    check_fit(line2, 13.0, 366, kind="sans", bold=False)
+    tags_svg = _render_tag_row(
+        t, tags, start_x=22, y=122, max_right=392, font_size=10.5, height=24, pad_x=9, gap=7
+    )
+    aria = f"{title} - {line1} {line2}"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 164" width="412" height="164" role="img" aria-label="{esc(aria)}">
+  <style>.sans {{ font-family: {FONT_SANS}; }} .mono {{ font-family: {FONT_MONO}; }}</style>
+  <rect x="0.5" y="0.5" width="411" height="163" rx="14" fill="{t['canvas']}" stroke="{t['border']}" />
+  <rect x="16" y="18" width="3" height="20" rx="1.5" fill="{t['accent']}" />
+
+  <text x="27" y="32" class="mono" font-size="11" font-weight="700" fill="{t['accent_text']}" letter-spacing="0.6">{esc(kicker)}</text>
+  <text x="390" y="33" class="sans" font-size="14" font-weight="700" fill="{t['accent_text']}" text-anchor="end">↗</text>
+
+  <text x="22" y="64" class="sans" font-size="18" font-weight="800" fill="{t['text']}" letter-spacing="-0.2">{esc(title)}</text>
+  <text x="22" y="88" class="sans" font-size="13" font-weight="500" fill="{t['muted']}">{esc(line1)}</text>
+  <text x="22" y="106" class="sans" font-size="13" font-weight="500" fill="{t['muted']}">{esc(line2)}</text>
+
+{tags_svg}
+</svg>"""
+
+
 def main() -> None:
     outs: list[Path] = []
     for tn, th in THEMES.items():
         outs.append(write_svg(f"hero-{tn}.svg", svg_hero(th)))
         for stem, label, w in CONTACT_PILLS:
             outs.append(write_svg(f"{stem}-{tn}.svg", svg_pill(th, label, w, height=32)))
+        outs.append(write_svg(f"spec-rag-{tn}.svg", svg_flagship_rag(th)))
+        for stem, kicker, title, l1, l2, tags in BENTO_CARDS:
+            outs.append(write_svg(f"{stem}-{tn}.svg", svg_bento_card(th, kicker, title, l1, l2, tags)))
+        for stem, label, w in DEMO_PILLS:
+            outs.append(
+                write_svg(f"{stem}-{tn}.svg", svg_pill(th, label, w, height=30, accent_border=True))
+            )
     print(f"Generated {len(outs)} SVGs (max {max(p.stat().st_size for p in outs)} bytes)")
 
 

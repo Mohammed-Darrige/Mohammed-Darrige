@@ -1,10 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" width="840" height="112" role="img" aria-label="Turkish Customer NLU RAG - Calibrated Abstention">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-label="Turkish Customer NLU RAG - 97.1% Recall@5 and 96.0% Abstention">
   <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
-  <rect x="0.5" y="0.5" width="839" height="111" rx="12" fill="#0E111D" stroke="#1E2230" />
-  <rect x="18" y="20" width="4" height="72" rx="2" fill="#E10600" />
-  <text x="34" y="35" class="mono" font-size="12" font-weight="700" fill="#A1A7B8" letter-spacing="0.9">TRACK 01 · NLP &amp; RETRIEVAL</text>
-  <text x="34" y="65" class="sans" font-size="21" font-weight="800" fill="#F4F4F5">Turkish Customer NLU RAG</text>
-  <text x="34" y="92" class="sans" font-size="15" font-weight="500" fill="#A1A7B8">Hybrid dense + Turkish tsvector RRF with 2-stage rerank</text>
-  <rect x="598" y="32" width="222" height="48" rx="10" fill="#2A1216" stroke="#E10600" />
-  <text x="709" y="61" class="sans" font-size="16" font-weight="700" fill="#E10600" text-anchor="middle">Calibrated Abstention</text>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="14" fill="#090B14" stroke="#1E2230" />
+  <rect x="18" y="20" width="4" height="88" rx="2" fill="#E10600" />
+
+  <text x="34" y="32" class="mono" font-size="11" font-weight="700" fill="#F87171" letter-spacing="0.6">NLP · RETRIEVAL · FLAGSHIP SYSTEM</text>
+  <text x="34" y="58" class="sans" font-size="22" font-weight="800" fill="#F4F4F5" letter-spacing="-0.3">Turkish Customer NLU RAG</text>
+  <text x="34" y="78" class="sans" font-size="13" font-weight="500" fill="#A1A7B8">Hybrid pgvector HNSW + Turkish tsvector RRF · 2-stage rerank</text>
+
+  <rect x="34.0" y="88.0" width="86" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="77.0" y="103.8" class="mono" font-size="11.0" font-weight="600" fill="#A1A7B8" text-anchor="middle">PostgreSQL</text>
+  <rect x="128.0" y="88.0" width="99" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="177.5" y="103.8" class="mono" font-size="11.0" font-weight="600" fill="#A1A7B8" text-anchor="middle">Hugging Face</text>
+  <rect x="235.0" y="88.0" width="60" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="265.0" y="103.8" class="mono" font-size="11.0" font-weight="600" fill="#A1A7B8" text-anchor="middle">Docker</text>
+  <rect x="303.0" y="88.0" width="93" height="24.0" rx="6" fill="#151B2E" stroke="#1E2230" />
+  <text x="349.5" y="103.8" class="mono" font-size="11.0" font-weight="600" fill="#A1A7B8" text-anchor="middle">Frozen Eval</text>
+
+  <rect x="610" y="30" width="208" height="68" rx="10" fill="#261117" stroke="#E10600" />
+  <text x="714" y="58" class="mono" font-size="14" font-weight="700" fill="#F4F4F5" text-anchor="middle">97.1% Recall@5</text>
+  <text x="714" y="80" class="mono" font-size="12" font-weight="600" fill="#F87171" text-anchor="middle">96.0% Abstention</text>
+
+  <text x="822" y="22" class="sans" font-size="14" font-weight="700" fill="#F87171" text-anchor="end">↗</text>
 </svg>
